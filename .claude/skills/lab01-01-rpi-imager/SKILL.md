@@ -1,5 +1,5 @@
 ---
-name: rpi-imager
+name: lab01-01-rpi-imager
 description: Guide students through flashing Raspberry Pi OS images using rpi-imager GUI on Linux. Checks prerequisites, detects viable target devices, and provides a walkthrough of the GUI application.
 compatibility: claude
 ---
@@ -124,7 +124,7 @@ Warn if multiple candidates are found and let the user confirm their target.
 ## Routing
 
 If this skill was activated in a step-by-step manner, upon completion call the
-skill `ssh-local`, going through its contents step by step.
+skill `lab01-02-ssh-local`, going through its contents step by step.
 
 ---
 

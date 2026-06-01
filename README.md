@@ -1,10 +1,10 @@
-# An Introduction to Internet of Things
+# Laboratory to an Introduction to Internet of Things
 
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)
 
-This repository contains the course material to an introductory Internet of
-Things class offered at the Polytechnic University of Timișoara (Universitatea
-Politehnica din Timișoara － UPT). Including:
+This repository contains the development environment for laboratory exercises on
+an introductory Internet of Things class offered at the Polytechnic University
+of Timișoara (Universitatea Politehnica din Timișoara － UPT). Including:
 
 - An development shell with all dependencies managed using
   [devenv](https://devenv.sh/);
@@ -38,7 +38,7 @@ Politehnica din Timișoara － UPT). Including:
 2. Clone this repository
 
 ```bash
-git clone https://github.com/de-abreu/iot-classes.git
+git clone https://github.com/de-abreu/iot-labs.git
 ```
 
 Then you got two options:

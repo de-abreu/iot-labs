@@ -1,5 +1,5 @@
 ---
-name: class-1-wrap-up
+name: lab01-04-wrap-up
 description: Activated when the student completes all steps of class 1. Invites the student to a review quiz and then routes to report submission.
 compatibility: claude
 ---

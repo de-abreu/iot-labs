@@ -35,7 +35,7 @@ they would like to undertake:
 
 ### Class 1: Initial OS and Sensor Setup
 
-Call the skill `rpi-imager`, going through its contents step by step.
+Call the skill `lab01-01-rpi-imager`, going through its contents step by step.
 
 ### Classes 2–4: Not yet developed
 

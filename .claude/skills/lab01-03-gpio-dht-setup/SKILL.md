@@ -1,5 +1,5 @@
 ---
-name: gpio-dht-setup
+name: lab01-03-gpio-dht-setup
 description: Guide students through understanding Raspberry Pi GPIO pins and setting up a DHT11 humidity/temperature sensor. Covers GPIO overview, sensor specifications, breadboard wiring, and Python scripting with adafruit-circuitpython-dht.
 compatibility: claude
 ---
@@ -39,7 +39,7 @@ Remind the student to have:
 - A breadboard
 - 3 female-to-male jumper cables
 - A 10K Ohm resistor
-- The SSH key and connection set up (see the `ssh-local` skill)
+- The SSH key and connection set up (see the `lab01-02-ssh-local` skill)
 
 ---
 
@@ -84,7 +84,7 @@ Explain the identifiable pin groupings:
 Then ask the student to display the GPIO pinout diagram by running:
 
 ```bash
-feh .claude/skills/gpio-dht-setup/gpio-pinout.png
+feh .claude/skills/lab01-03-gpio-dht-setup/gpio-pinout.png
 ```
 
 ---
@@ -203,8 +203,8 @@ connecting the jumper cables to the Raspberry Pi pins. Then ask the student to
 display the expected breadboard setup images by running:
 
 ```bash
-feh .claude/skills/gpio-dht-setup/dht11-breadboard-1.png
-feh .claude/skills/gpio-dht-setup/dht11-breadboard-2.png
+feh .claude/skills/lab01-03-gpio-dht-setup/dht11-breadboard-1.png
+feh .claude/skills/lab01-03-gpio-dht-setup/dht11-breadboard-2.png
 ```
 
 These images show the DHT11 on a breadboard with:
@@ -220,7 +220,7 @@ When they confirm, ask the student to display the full wiring diagram by
 running:
 
 ```bash
-feh .claude/skills/gpio-dht-setup/dht11-wiring-diagram.png
+feh .claude/skills/lab01-03-gpio-dht-setup/dht11-wiring-diagram.png
 ```
 
 This diagram shows a complete valid configuration connecting the DHT11 through
@@ -376,7 +376,7 @@ If everything checks out, mark the todo list as complete.
 ## Routing
 
 If this skill was activated in a step-by-step manner, upon completion call the
-`class-1-wrap-up` skill.
+`lab01-04-wrap-up` skill.
 
 ---
 

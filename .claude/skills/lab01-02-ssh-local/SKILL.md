@@ -1,5 +1,5 @@
 ---
-name: ssh-local
+name: lab01-02-ssh-local
 description: Guide students through establishing SSH connectivity to a Raspberry Pi over a direct Ethernet connection. Covers interface configuration, mDNS resolution, key-based authentication, and troubleshooting common issues.
 compatibility: claude
 ---
@@ -36,7 +36,7 @@ Remind the student to have:
 
 - A Raspberry Pi powered, with the micro SD card containing its OS image
   inserted, and SSH enabled (Raspberry Pi OS enables this by default when
-  configured through `rpi-imager`)
+  configured through `lab01-01-rpi-imager`)
 - An Ethernet cable connecting their computer directly to the Pi
 - The Pi's username and password (set during imaging)
 - The Pi's hostname (set during imaging)
@@ -192,9 +192,10 @@ ssh <user>@<hostname>.local 'systemctl status avahi-daemon'
 
 ## Step 3: Create an SSH key for passwordless authentication
 
-Instruct the student on creating a ssh key. This avoids typing passwords
-repeatedly and, more importantly, prevents the agent from ever receiving the
-user's actual password through the chat.
+Ask the student the username and hostname they've picked when creating the
+RaspberryOS image, then instruct the student on creating a ssh key. This avoids
+typing passwords repeatedly and, more importantly, prevents the agent from ever
+receiving the user's actual password through the chat.
 
 ### On the student's terminal
 
@@ -250,7 +251,7 @@ Python code. If both connections work, the setup is complete.
 
 ## Step 5: Next steps
 
-Call the skill `gpio-dht-setup`, going through its contents in a walkthrough
+Call the skill `lab01-03-gpio-dht-setup`, going through its contents in a walkthrough
 fashion.
 
 ---
@@ -308,7 +309,7 @@ Common causes:
 ## Routing
 
 If this skill was activated in a step-by-step manner, upon completion call the
-skill `ssh-local`, going through its contents step by step.
+skill `lab01-02-ssh-local`, going through its contents step by step.
 
 ---
 
