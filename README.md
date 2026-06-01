@@ -2,6 +2,8 @@
 
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)
 
+![Zed Editor with the Agent tab opened in a conversation with the "Learn" agent](./imgs/zed-interface.png)
+
 This repository contains the development environment for laboratory exercises on
 an introductory Internet of Things class offered at the Polytechnic University
 of Timișoara (Universitatea Politehnica din Timișoara － UPT). Including:

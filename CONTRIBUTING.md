@@ -1,9 +1,9 @@
 # Contributing
 
-If you are a (human) IoT professor or teaching assistant that would like to make
-changes to this project, you're in luck: it is fully free and open-source. Forks
-and contributions are more than welcome. Here is what you'll need to know to
-make sense of it.
+If you are a (human) professor or teaching assistant giving a class on the topic
+of Internet of Things that would like to make changes to this project, you're in
+luck: it is fully free and open-source. Forks and contributions are more than
+welcome. Here is what you'll need to know to make sense of it.
 
 ## Agents
 
@@ -21,21 +21,39 @@ through a class can load other skills relevant to the steps necessary to
 complete that class. Because skills are modular, content from previous classes
 can be loaded on demand in all following classes.
 
-Available skills are defined in [`.claude/skills/`](.claude/skills/):
+### Naming Convention
 
-| Skill                  | Purpose                                                  |
-| ---------------------- | -------------------------------------------------------- |
-| `introduction`         | Greeting, class selection, report consent, routing       |
-| `rpi-imager`           | Flashing the Raspberry Pi OS SD card                     |
-| `ssh-local`            | Connecting to the Raspberry Pi via SSH                   |
-| `gpio-dht-setup`       | Wiring and reading the DHT11 temperature/humidity sensor |
-| `web-server`           | Setting up a web server on the Raspberry Pi              |
-| `mobile-notifications` | Push notifications to a mobile device                    |
-| `cloud-data`           | Publishing sensor data to the cloud                      |
-| `submit-report`        | Submitting a session report to the report server         |
+Each lab skill is named following the pattern `labXX-YY-description`:
+
+- `XX` — class/lab number (e.g. `01`)
+- `YY` — step number within that class (e.g. `01`, `02`)
+- `description` — a short hyphenated summary of the step
+
+Non-lab skills (intro, routing, utilities) omit the `labXX-YY-` prefix.
+
+### Available Skills
+
+All skills live under [`.claude/skills/`](.claude/skills/):
+
+| Skill                                                                          | Purpose                                                         |
+| ------------------------------------------------------------------------------ | --------------------------------------------------------------- |
+| [`introduction`](./.claude/skills/introduction/SKILL.md)                       | Greeting, consent, agent role introduction                      |
+| [`class-selection`](./.claude/skills/class-selection/SKILL.md)                 | Present available classes to the student and route to the skill |
+| [`lab01-01-rpi-imager`](./.claude/skills/lab01-01-rpi-imager/SKILL.md)         | Flashing the Raspberry Pi OS SD card                            |
+| [`lab01-02-ssh-local`](./.claude/skills/lab01-02-ssh-local/SKILL.md)           | Connecting to the Raspberry Pi via SSH                          |
+| [`lab01-03-gpio-dht-setup`](./.claude/skills/lab01-03-gpio-dht-setup/SKILL.md) | Wiring and reading the DHT11 temperature/humidity sensor        |
+| [`lab01-04-wrap-up`](./.claude/skills/lab01-04-wrap-up/SKILL.md)               | Wrapping up the first class and guiding report submission       |
+| [`web-server`](./.claude/skills/web-server/SKILL.md)                           | Setting up a web server on the Raspberry Pi                     |
+| [`mobile-notifications`](./.claude/skills/mobile-notifications/SKILL.md)       | Push notifications to a mobile device                           |
+| [`cloud-data`](./.claude/skills/cloud-data/SKILL.md)                           | Publishing sensor data to the cloud                             |
+| [`submit-report`](./.claude/skills/submit-report/SKILL.md)                     | Submitting a session report to the report server                |
+
+### Entry Point
 
 The [introduction](.claude/skills/introduction/SKILL.md) skill is the starting
-point from which all other skills are loaded.
+point from which all other skills are loaded. It delegates class selection to
+the [class-selection](.claude/skills/class-selection/SKILL.md) skill, which in
+turn routes to the appropriate `labXX-YY-*` skill.
 
 ## Tools
 
