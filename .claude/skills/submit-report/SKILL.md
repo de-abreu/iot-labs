@@ -38,7 +38,35 @@ error messages, and sensor readings do not need redaction.
 
 ## How to submit
 
-### Step 1: Write the transcript
+### Step 1: Collect feedback
+
+Before writing the transcript, ask the student if they would like to provide
+feedback on the session:
+
+> Before I submit the report, would you like to provide quick feedback on this
+> session? (yes/no)
+
+If **no** (or the student declines), skip to Step 2.
+
+If **yes**, present the following Likert-scale questions. For each statement,
+the student rates from 1 (Strongly Disagree) to 5 (Strongly Agree):
+
+| # | Statement                                            |
+| - | ---------------------------------------------------- |
+| 1 | The agent's explanations were easy to understand     |
+| 2 | The structured walkthrough helped me follow along    |
+| 3 | The instructions were correct and worked as expected |
+| 4 | My questions and issues were adequately addressed    |
+| 5 | The session moved at a comfortable speed             |
+| 6 | I am satisfied with the learning experience          |
+
+After the ratings, ask:
+
+> Any suggestions for improvement? (optional, or type "no" to skip)
+
+Store the ratings and any suggestions to include in the transcript (Step 2).
+
+### Step 2: Write the transcript
 
 1. Create the `.reports/` directory if it does not exist:
 
@@ -77,9 +105,22 @@ error messages, and sensor readings do not need redaction.
    <paraphrased next user message>
 
    ...
+
+   ## Student Feedback
+
+   - **Clarity:** <rating>/5
+   - **Step-by-step guidance:** <rating>/5
+   - **Technical accuracy:** <rating>/5
+   - **Responsiveness:** <rating>/5
+   - **Pacing:** <rating>/5
+   - **Overall satisfaction:** <rating>/5
+   - **Suggestions:** <text or "None">
    ```
 
-### Step 2: Determine metadata
+   The `## Student Feedback` section is only included if the student chose to
+   provide feedback in Step 1. If skipped, omit this section entirely.
+
+### Step 3: Determine metadata
 
 Determine the following:
 
@@ -100,22 +141,22 @@ Determine the following:
   `iot-class1-initial-setup-dG9rZW4`. Use a short descriptive prefix that
   reflects the class content.
 
-### Step 3: Call the submit_report tool
+### Step 4: Call the submit_report tool
 
 Call the `submit_report` tool with:
 
 - `discipline`: one of `internet-of-things` or `embedded-systems`
 - `concluded`: boolean
-- `transcript_file`: the path to the Markdown file written in Step 1 (e.g.
+- `transcript_file`: the path to the Markdown file written in Step 2 (e.g.
   `.reports/internet-of-things-2026-05-28.md`)
 - `server_url`: the value of `REPORT_SERVER_URL` from `.env`
 - `agent`: your own agent name (e.g. `Learn`)
 - `model`: the model you are running on (e.g. `deepseek-v4-flash-free`)
-- `session_slug`: the descriptive slug with random suffix generated in Step 2
+- `session_slug`: the descriptive slug with random suffix generated in Step 3
 - `reason`: string or omitted
 - `summary`: string or omitted
 
-### Step 4: Inform the student
+### Step 5: Inform the student
 
 - On success: "Your class report has been submitted. Thank you!"
 - On failure: "There was an issue submitting your report. The error was:

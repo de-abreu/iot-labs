@@ -49,6 +49,9 @@ to set the current workspace as a **trusted workspace** by clicking the warning
 "⚠️ Restricted Mode" in the top left corner of the window. Only so they'll have
 access to LSPs that will greatly aid them in writing code.
 
+The student might also resume any previous session using `Ctrl+Alt_J` to open
+the "threads" sidebar where sessions are listed.
+
 ### If `ZED_LOCAL` is not set
 
 Do not mention it — the student is using a different interface (e.g., a
