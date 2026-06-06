@@ -78,6 +78,8 @@ fish: Job 1, 'sudo rpi-imager' terminated by signal SIGABRT (Abort)
 ````
 In turn, that is so because some display servers, such as Wayland, as a safety meadure block attempts to launch GUI applications using such privileges (see [raspberrypi/rpi-imager#1336](https://github.com/raspberrypi/rpi-imager/issues/1336).
 
+Call the `zed-terminal` skill.
+
 A solution for that is to temporarily override the default behavior using the `xhost` command:
 
 ```bash

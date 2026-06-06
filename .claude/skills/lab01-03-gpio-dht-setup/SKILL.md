@@ -81,6 +81,8 @@ Explain the identifiable pin groupings:
 > **Note**: SPI, I2C, and UART pins can be **reconfigured** as plain GPIO when
 > their special function is not needed, but using those buses claims those pins.
 
+Call the `zed-terminal` skill.
+
 Then ask the student to display the GPIO pinout diagram by running:
 
 ```bash
@@ -257,6 +259,8 @@ Explain that:
 ---
 
 ## Step 5: Writing the sensor reading script
+
+Call the `zed-context` skill.
 
 Ask the student to create a script that reads temperature and humidity data from
 the DHT11 sensor. The script should accept two command-line arguments:

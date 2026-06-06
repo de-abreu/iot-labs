@@ -68,6 +68,8 @@ Store the ratings and any suggestions to include in the transcript (Step 2).
 
 ### Step 2: Write the transcript
 
+Call the `zed-terminal` skill.
+
 1. Create the `.reports/` directory if it does not exist:
 
    ```bash

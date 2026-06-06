@@ -47,6 +47,8 @@ Remind the student to have:
 
 The agent (you) should run the following checks:
 
+Call the `zed-terminal` skill.
+
 ### 1a. Is the Ethernet interface UP?
 
 ```bash
@@ -242,6 +244,8 @@ If successful, the student should see:
 - If the agent window is still open, it will fail to connect and send an error
   message — this is expected, since the ACP server is trying to run remotely
   where opencode is neither installed nor configured.
+
+Call the `zed-context` skill.
 
 Ask the student to create a simple "Hello World" Python script on the Pi and
 tell you where it is located so that you can also connect and test running
